@@ -1960,6 +1960,17 @@
           "id": "xxe5v3f9il4b9"
         }
       }
+    },
+    "/api/v2/test": {
+      "get": {
+        "summary": "Your GET endpoint",
+        "tags": [],
+        "responses": {},
+        "operationId": "get-api-v2-test",
+        "x-stoplight": {
+          "id": "j3fvm4ts90adw"
+        }
+      }
     }
   },
   "components": {
